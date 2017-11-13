@@ -68,7 +68,7 @@ ordersSeqRDDMap.take(10).foreach(println)
 
 
 
-### Assignment - 5 (SequenceFile using saveAsHadoopFile)
+### Assignment - 5 (SequenceFile using saveAsHadoopFile) - Created a ticket for this request
 
 #### Write sequence file by using saveAsHadoopFile:
 
@@ -80,3 +80,8 @@ import org.apache.hadoop.io._
 val ordersRDDMap = ordersRDD.map(x => (new IntWritable(x.split(",")(0).toInt),new Text(x)))
 
 ordersRDDMap.saveAsNewAPIHadoopFile("/user/shubhaprasadsamal/data/RDDHadoopFile/orders")
+
+
+### Assignment - 6 (SequenceFile using saveAsHadoopFile) - Created a ticket for this request
+
+#### Read the sequence file by using saveAsHadoopFile:
