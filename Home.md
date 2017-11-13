@@ -75,6 +75,8 @@ ordersSeqRDDMap.take(10).foreach(println)
 
 val ordersRDD = sc.textFile("file:///home/shubhaprasadsamal/data/retail_db/orders")
 
+import org.apache.hadoop.io._
+
 val ordersRDDMap = ordersRDD.map(x => (new IntWritable(x.split(",")(0).toInt),new Text(x)))
 
 ordersRDDMap.saveAsNewAPIHadoopFile("/user/shubhaprasadsamal/data/RDDHadoopFile/orders")
