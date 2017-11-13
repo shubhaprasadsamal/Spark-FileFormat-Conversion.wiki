@@ -15,7 +15,7 @@ val ordersRDDMapSeq = ordersRDDMap.saveAsTextFile("/user/shubhaprasadsamal/data/
 
 * create Key,value pair of RDD in order to save as sequence file:
 
-val ordersRDDMap = ordersRDD.map(x => (x.split(",")(0),x))
+val ordersRDDMap = ordersRDD.map(x => (x.split(",")(0).toInt,x))
 
 val ordersRDDMapSeq = ordersRDDMap.saveAsSequenceFile("/user/shubhaprasadsamal/data/RDDSeq/orders")
 
